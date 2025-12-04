@@ -1,0 +1,4 @@
+[
+    { "id": 1, "type": "Betelgeusian", "traits": { "eyes": 3, "skin": "green", "legs": 4 } },
+    { "id": 2, "type": "Martian", "traits": { "eyes": 2, "skin": "red", "legs": 2 } }
+]
